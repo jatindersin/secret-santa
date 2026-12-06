@@ -75,7 +75,7 @@ export default function App() {
       setStep(4);
 
       setMessage(
-        "📍 Collect your Secret Santa gift from inside the bar fridge near the bins."
+        "📍 Collect your Secret Santa gift from first aid drawer."
       );
 
       fireConfetti();
