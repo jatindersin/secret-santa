@@ -191,7 +191,7 @@ export default function App() {
               <p>
                 I keep things cold all day long.
                 Drinks and lunches don't stay warm.
-                What am I?
+                What am I ?
               </p>
 
               <input
